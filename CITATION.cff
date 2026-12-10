@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "Data and code for: When Does a Simulated Fault Begin? A Mechanism-Based Audit of the Tennessee Eastman Benchmark"
+authors:
+  - family-names: Medetbayeva
+    given-names: Salima
+    orcid: "https://orcid.org/0000-0002-3753-7122"
+    affiliation: "Department of IT Technology, Kazakh National Agrarian Research University"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/Salimam00/tep-fault-onset-audit"
+keywords: [Tennessee Eastman process, fault onset, detection delay, benchmark evaluation, process monitoring]

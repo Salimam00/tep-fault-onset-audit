@@ -1,0 +1,10 @@
+{
+  "title": "Data and code for: When Does a Simulated Fault Begin? A Mechanism-Based Audit of the Tennessee Eastman Benchmark",
+  "upload_type": "dataset",
+  "description": "Run-level outputs, verification notebook and replication scripts for the manuscript 'When Does a Simulated Fault Begin? A Mechanism-Based Audit of the Tennessee Eastman Benchmark'. The Colab notebook checks the manuscript tables against the run-level outputs, recomputes the predicted activation-to-onset lags from the simulator source, and checks or regenerates the standard-protocol replication.",
+  "creators": [
+    {"name": "Medetbayeva, Salima", "affiliation": "Kazakh National Agrarian Research University", "orcid": "0000-0002-3753-7122"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["Tennessee Eastman process", "fault onset", "detection delay", "benchmark evaluation", "process monitoring"]
+}
